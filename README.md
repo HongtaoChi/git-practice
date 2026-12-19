@@ -15,3 +15,4 @@ powershell -ExecutionPolicy Bypass -File .\hello.ps1
 ```powershell
 powershell -ExecutionPolicy Bypass -File .\hello.ps1 -Name "chi"
 ```
+- 第一次修改：我正在进行 Git 实战练习。
